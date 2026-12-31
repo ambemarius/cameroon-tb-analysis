@@ -1,5 +1,7 @@
 # How well is Cameroon finding and treating tuberculosis?
 
+[![Test and release](https://github.com/ambemarius/cameroon-tb-analysis/actions/workflows/ci.yml/badge.svg)](https://github.com/ambemarius/cameroon-tb-analysis/actions/workflows/ci.yml)
+
 A trend analysis of WHO Global TB Programme data, 2000 to 2024, comparing Cameroon with the WHO African Region.
 
 ## Question
@@ -73,6 +75,17 @@ python analysis.py
 ```
 
 Outputs: `figures/` (PNG and SVG), `results/key_figures.json`, `results/cameroon_indicators.csv`.
+
+## Tests
+
+```bash
+pip install -r requirements-dev.txt
+python -m pytest
+```
+
+The 34 tests run the full analysis in a temporary folder and check that every figure and table is produced, that the numbers are internally consistent (missed cases equal estimated minus notified cases, percentages stay between 0 and 100, estimates sit inside their uncertainty ranges), that incomplete outcome cohorts are flagged, and that the headline numbers still match this write-up.
+
+GitHub Actions runs the tests on every push and pull request. A commit is promoted to the `production` branch only when all of them pass.
 
 ## Author
 
