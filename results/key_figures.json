@@ -1,0 +1,54 @@
+{
+  "latest_year": 2024,
+  "estimated_incidence_100k": 132.0,
+  "estimated_incidence_100k_range": [
+    80.0,
+    257.0
+  ],
+  "incidence_100k_2000": 84.0,
+  "incidence_change_since_2015_pct": -38.3,
+  "estimated_cases": 38000,
+  "notified_cases": 26551,
+  "estimated_missed_cases": 11449,
+  "estimated_missed_cases_range": [
+    0,
+    48449
+  ],
+  "treatment_coverage_pct": 69.0,
+  "treatment_coverage_range": [
+    36.0,
+    110.0
+  ],
+  "treatment_coverage_pct_2015": 54.0,
+  "afr_treatment_coverage_pct": 73.7,
+  "bact_confirmed_pct": 80.8,
+  "afr_bact_confirmed_pct": 69.8,
+  "outcome_cohort_year": 2023,
+  "treatment_success_pct": 89.1,
+  "afr_treatment_success_pct": 89.3,
+  "died_pct": 5.0,
+  "lost_pct": 4.1,
+  "hiv_pos_among_tested_pct": 15.4,
+  "hiv_pos_among_tested_pct_2015": 35.8,
+  "children_pct": 6.6,
+  "data_quality_checks": {
+    "outcome_cohort_vs_notified": {
+      "2012": 0.99,
+      "2013": 0.59,
+      "2014": 1.0,
+      "2015": 1.0,
+      "2016": 1.0,
+      "2017": 0.99,
+      "2018": 0.99,
+      "2019": 0.99,
+      "2020": 1.0,
+      "2021": 1.0,
+      "2022": 1.0,
+      "2023": 0.98
+    },
+    "incomplete_cohort_years": [
+      2013
+    ],
+    "missing_years_notifications": []
+  }
+}
